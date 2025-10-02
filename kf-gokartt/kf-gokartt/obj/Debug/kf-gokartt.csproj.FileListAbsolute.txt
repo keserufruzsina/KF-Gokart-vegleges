@@ -1,0 +1,7 @@
+C:\Users\fruzs\Desktop\iskolai\C#\kf-gokartt\kf-gokartt\bin\Debug\kf-gokartt.exe.config
+C:\Users\fruzs\Desktop\iskolai\C#\kf-gokartt\kf-gokartt\bin\Debug\kf-gokartt.exe
+C:\Users\fruzs\Desktop\iskolai\C#\kf-gokartt\kf-gokartt\bin\Debug\kf-gokartt.pdb
+C:\Users\fruzs\Desktop\iskolai\C#\kf-gokartt\kf-gokartt\obj\Debug\kf-gokartt.csproj.AssemblyReference.cache
+C:\Users\fruzs\Desktop\iskolai\C#\kf-gokartt\kf-gokartt\obj\Debug\kf-gokartt.csproj.CoreCompileInputs.cache
+C:\Users\fruzs\Desktop\iskolai\C#\kf-gokartt\kf-gokartt\obj\Debug\kf-gokartt.exe
+C:\Users\fruzs\Desktop\iskolai\C#\kf-gokartt\kf-gokartt\obj\Debug\kf-gokartt.pdb
